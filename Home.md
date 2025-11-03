@@ -33,6 +33,8 @@ https://craftinginterpreters.com/
 
 https://barionleg.github.io/game-programming-patterns/html/index.html
 
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/8ae4ea7a-465f-40ab-8de5-cd4e2502ce2f" />
+](https://barionleg.github.io/game-programming-patterns/html/index.html)
 
 [<img width="829" height="667" alt="image" src="https://github.com/user-attachments/assets/680b39ec-27d3-4a7d-97d6-11138a5b2c8f" />
 ](http://www.architectrichardengland.com/index.php/about/)
