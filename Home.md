@@ -1,5 +1,21 @@
 [Welcome to the game-programming-patterns wiki!](https://github.com/barionleg/game-programming-patterns/wiki/Home/)
 
+[Английская версия (оригинал) в различных форматах, включая бумажный вариант ](http://gameprogrammingpatterns.com/)
+
+[Русская версия (martalex) на GitBooks ](https://martalex.gitbooks.io/gameprogrammingpatterns/)
+
+[Русская версия (likerrr) на GitBooks ](https://likerrr.gitbooks.io/gameprogrammingpatterns/)
+
+[Исходники книги в формате Markdown](https://github.com/munificent/game-programming-patterns)
+
+<img width="771" height="486" alt="image" src="https://github.com/user-attachments/assets/553f2f15-c412-4b6f-8b3a-e2e29bb37286" />
+
+on Physic Chemie enad dialects Pycckuü
+
+Game Programming Patterns by Robert Nystrom. В книге рассматриваются различные шаблоны проектирования, применительно к геймдеву. Это не что-то новое, а просто удобная подборка с примерами и доступным описанием. Крайне рекомендую к прочтению, читается и воспринимается книга легко. Краткий список шаблонов, которые рассмотрены в книге: Command, Flyweight, Observer, Prototype, Singleton, State, Component, Event Queue и прочее. На английском языке книга доступна в разных форматах на сайте автора. Есть и исходники, и переводы на русский язык.
+
+
+
 http://gameprogrammingpatterns.com/
 
 https://jabocrack1.gitbook.io/shabloni-igrovogo-programmirovaniya/predislovie/arhitektura-proizvoditelnost-i-igri
