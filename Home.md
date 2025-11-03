@@ -1,5 +1,6 @@
 [Welcome to the game-programming-patterns wiki!](https://github.com/barionleg/game-programming-patterns/wiki/Home/)
 
+http://gameprogrammingpatterns.com/
 
 https://jabocrack1.gitbook.io/shabloni-igrovogo-programmirovaniya/predislovie/arhitektura-proizvoditelnost-i-igri
 
