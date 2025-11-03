@@ -1,6 +1,17 @@
 [Welcome to the game-programming-patterns wiki!](https://github.com/barionleg/game-programming-patterns/wiki/Home/)
 
 
+https://jabocrack1.gitbook.io/shabloni-igrovogo-programmirovaniya/predislovie/arhitektura-proizvoditelnost-i-igri
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1de7022a-c95b-4b77-8812-2b229505e3e4" />
+
+
+https://barionleg.github.io/game-programming-patterns/shabloni-igrovogo-programmirovaniya.md
+
+https://craftinginterpreters.com/
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/28f778f6-19af-4b2d-b983-6d89087c3811" />
+
 
 # Шаблоны игрового программирования
 
@@ -25,6 +36,9 @@
 > _Исправлено форматирование; исправлены перепутанные картинки; расставлены недостающие внутренние ссылки; внешние ссылки, где это возможно, заменены на соотв. русскоязычные._
 >
 > _Автор данной гит-книги не является автором оригинала и перевода._
+
+
+Caractéristiques · Date de parution. **/**/**** · Editeur. Genever Benning · Format. Grand Format · Présentation. Broché · Nb. de pages. 345 pages · Poids. 0.63 Kg.
 
 
 
