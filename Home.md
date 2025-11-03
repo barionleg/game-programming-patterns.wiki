@@ -76,6 +76,9 @@ Caractéristiques · Date de parution. **/**/**** · Editeur. Genever Benning ·
 
 
 
+https://craftinginterpreters.com/functions.html#top
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/69164fe9-e356-4fa3-aab5-3a7db6d45d05" />
 
 
 
