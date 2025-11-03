@@ -14,6 +14,21 @@ https://craftinginterpreters.com/
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/28f778f6-19af-4b2d-b983-6d89087c3811" />
 
 
+
+https://barionleg.github.io/game-programming-patterns/html/index.html
+
+
+[<img width="829" height="667" alt="image" src="https://github.com/user-attachments/assets/680b39ec-27d3-4a7d-97d6-11138a5b2c8f" />
+](http://www.architectrichardengland.com/index.php/about/)
+
+http://gameprogrammingpatterns.com/
+
+<img width="300" height="375" alt="image" src="https://github.com/user-attachments/assets/c7ffc59d-121b-4262-ba28-5f01e779efa1" />
+
+https://craftinginterpreters.com/
+
+
+
 # Шаблоны игрового программирования
 
 ![](/assets/gpp-logo.png)
@@ -40,6 +55,9 @@ https://craftinginterpreters.com/
 
 
 Caractéristiques · Date de parution. **/**/**** · Editeur. Genever Benning · Format. Grand Format · Présentation. Broché · Nb. de pages. 345 pages · Poids. 0.63 Kg.
+
+
+
 
 
 
